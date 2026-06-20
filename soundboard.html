@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sound Board</title>
+
+<style>
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding:40px;
+}
+
+h1{
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+button{
+    padding:25px;
+    font-size:20px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:#38bdf8;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.back{
+    margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<h1>🔊 Sound Board</h1>
+
+<div class="grid">
+<button onclick="play('ace.mp3')"> Ace</button>
+<button onclick="play('amogus.mp3')"> Amogus</button>
+<button onclick="play('ankha.mp3')"> Ankha</button>
+<button onclick="play('augh.mp3')"> Snore</button>
+
+<button onclick="play('boom.mp3')"> Boom</button>
+<button onclick="play('burp.mp3')"> Burp</button>
+<button onclick="play('chickenscream.mp3')"> Chicken on tree</button>
+<button onclick="play('cupcakke.mp3')"> Cupcakke - WARNING!</button>
+
+<button onclick="play('cupcakke2.mp3')"> Cupcakke 2 - Warning!</button>
+<button onclick="play('discordleave.mp3')"> Discord leave</button>
+<button onclick="play('enrique.mp3')"> Enrique</button>
+<button onclick="play('fahh.mp3')"> Fahh</button>
+
+<button onclick="play('fart.mp3')"> Fart</button>
+<button onclick="play('hubintro.mp3')"> Hub intro</button>
+<button onclick="play('meow.mp3')"> Meow</button>
+<button onclick="play('outro2017.mp3')"> Outro 2017</button>
+
+<button onclick="play('running.mp3')"> Why r u running?</button>
+<button onclick="play('smallfart.mp3')"> Small fart</button>
+<button onclick="play('sneeze.mp3')"> Sneeze</button>
+<button onclick="play('tiki.mp3')"> Tiki</button>
+<button onclick="play('wetfart.mp3')"> Wet Fart</button>
+
+
+</div>
+
+<script>
+const audio = new Audio();
+
+function play(file){
+    audio.pause();
+    audio.currentTime = 0;
+    audio.src = file;
+    audio.play();
+}
+</script>
+
+<div class="back">
+<button onclick="location.href='index.html'">
+⬅ Back
+</button>
+</div>
+
+<script>
+function playTone(freq){
+    const ctx = new(window.AudioContext||window.webkitAudioContext)();
+    const osc = ctx.createOscillator();
+    osc.frequency.value = freq;
+    osc.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime+0.25);
+}
+</script>
+
+</body>
+</html>

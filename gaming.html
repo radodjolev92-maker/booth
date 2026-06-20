@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retro Gaming</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:50px;
+}
+
+h1{
+    font-size:3rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:20px;
+    padding:20px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.icon{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.back{
+    display:block;
+    width:200px;
+    margin:30px auto;
+    text-align:center;
+    text-decoration:none;
+    color:white;
+    background:#334155;
+    padding:15px;
+    border-radius:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🎮 Retro Gaming Zone</h1>
+    <p>Explore classic gaming systems</p>
+</header>
+
+<div class="grid">
+
+<div class="card">
+    <div class="icon">🕹️</div>
+    <h2>NES</h2>
+    <p>Super Mario Bros, Zelda and more.</p>
+    <button onclick="alert('NES Collection Coming Soon!')">Open</button>
+</div>
+
+<div class="card">
+    <div class="icon">👾</div>
+    <h2>Game Boy</h2>
+    <p>Pokémon, Tetris and handheld classics.</p>
+    <button onclick="alert('Game Boy Collection Coming Soon!')">Open</button>
+</div>
+
+<div class="card">
+    <div class="icon">💿</div>
+    <h2>PlayStation 1</h2>
+    <p>Crash Bandicoot, Tekken and Spyro.</p>
+    <button onclick="alert('PS1 Collection Coming Soon!')">Open</button>
+</div>
+
+<div class="card">
+    <div class="icon">🍄</div>
+    <h2>Nintendo DS</h2>
+    <p>Mario Kart DS, New Super Mario Bros.</p>
+    <button onclick="alert('DS Collection Coming Soon!')">Open</button>
+</div>
+
+</div>
+
+<a class="back" href="index.html">⬅ Back to Booth</a>
+
+</body>
+</html>
